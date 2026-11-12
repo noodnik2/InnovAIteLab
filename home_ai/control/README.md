@@ -1,5 +1,17 @@
 # Home Control AI
 
+Part of [Home AI](../README.md) in the [InnovAIteLab](../../README.md), my laboratory for exploring AI toolsets and
+technology. This folder is where I explore using AI to query and control the devices around my house (thermostat,
+router, speakers, lighting, etc.) in natural language, mainly by building my own [MCP](https://modelcontextprotocol.io/)
+servers that let Claude talk to them, with a possible "dashboard" and an off-the-shelf hub such as Home Assistant to
+tie it together. It holds the vision and planning notes, and the first working server.
+
+## Contents
+
+| Folder                   | Description                                                                                           |
+|--------------------------|-------------------------------------------------------------------------------------------------------|
+| [sonos-mcp](./sonos-mcp) | TypeScript MCP server for querying and controlling the household Sonos system over the local network. |
+
 ## Prologue
 
 I'm interested in leveraging some APIs which may available for me to query and control devices around my house such as:
