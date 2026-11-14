@@ -1,0 +1,6 @@
+# Locally fetched plannotator binary (see scripts/fetch.sh)
+bin/
+# Session-only plugin wrapping the slash-command skills (see scripts/fetch.sh)
+plugin-cmds/
+# Plannotator plans, history, drafts and config.json (PLANNOTATOR_DATA_DIR)
+.plannotator-data/
